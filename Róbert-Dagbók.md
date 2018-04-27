@@ -4,3 +4,9 @@
 * skipulögðum hvernig átti að gera það
 * hlustuðum á Geir vera að tala um ip route
 ---
+### 27.4.2018
+* við tengum netin samann
+* gáfum routerum ip tolu
+* byrjuðum að static routa
+* lentum í vessenni sem Gerir gat ekki lagað
+---
