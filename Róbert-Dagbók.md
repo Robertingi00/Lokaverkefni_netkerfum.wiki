@@ -10,3 +10,12 @@
 * byrjuðum að static routa
 * lentum í vessenni sem Gerir gat ekki lagað
 ---
+### 4.5.2018
+---
+* Ég lagaði villun sem Geir gat ekki lagað.
+* Við klárðum tenginguna hjá heimanetinu sem notar ljósleiðara.
+* Byrjuðum að tengja ADSL leiðina og gerðum DHCP og virkaði allt.
+* Klárðumðum allt nema að configa routera
+---
+### 8.5.2018
+---
